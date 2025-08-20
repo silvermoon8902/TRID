@@ -29,3 +29,4 @@ Shan Jiang
 
 ## examples
 TRID_weights <- TRID(datExpr, datExpr_annotation)
+
